@@ -1,0 +1,129 @@
+{
+  "scope": "Virtual morphology objective, native-first with explicitly extra bounded fallback; not equal total simulator budget nor superiority of optimizer.",
+  "cases": 12,
+  "native_preserved": 2,
+  "fallback_verified": 10,
+  "abstained": 0,
+  "rows": [
+    {
+      "seed": 91811,
+      "goal": "broad",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 91811,
+      "goal": "tall",
+      "status": "native_preserved",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 0,
+      "simulation_evaluations": 0,
+      "verification_replays": 0
+    },
+    {
+      "seed": 29031,
+      "goal": "broad",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 29031,
+      "goal": "tall",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 40817,
+      "goal": "broad",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 40817,
+      "goal": "tall",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 117851,
+      "goal": "broad",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 117851,
+      "goal": "tall",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 72737,
+      "goal": "broad",
+      "status": "native_preserved",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 0,
+      "simulation_evaluations": 0,
+      "verification_replays": 0
+    },
+    {
+      "seed": 72737,
+      "goal": "tall",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 90693,
+      "goal": "broad",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    },
+    {
+      "seed": 90693,
+      "goal": "tall",
+      "status": "verified",
+      "native_evaluations": 16,
+      "native_replays": 2,
+      "planner_used": 64,
+      "simulation_evaluations": 1,
+      "verification_replays": 1
+    }
+  ]
+}

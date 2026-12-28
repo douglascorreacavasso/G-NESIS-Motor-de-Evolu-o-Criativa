@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+V0.7/genesis/cain/planner.cjs -text
+V0.7/genesis/cain/grafo.cjs -text
+
+V0.7/evidence/runs.csv -text
